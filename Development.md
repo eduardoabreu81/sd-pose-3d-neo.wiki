@@ -53,5 +53,5 @@ checkout:
 python tools/mh_convert.py <makehuman>/makehuman pose3d/mh
 ```
 
-It takes the base mesh, the default skeleton's skin weights (mapped onto the panel's bones) and the gender, age and
-weight targets.
+It takes the base mesh, the default skeleton's skin weights (mapped onto the panel's bones) and the gender and age
+targets.

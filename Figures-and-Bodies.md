@@ -18,15 +18,14 @@ The body is MakeHuman's base mesh, shaped by sliders:
 | Height (cm) | 90 to 210 |
 | Woman / man | 0 = woman, 1 = man |
 | Child / adult | 0 = child, 1 = adult |
-| Weight | 0 = thin, 1 = heavy |
 | Head size | 0.85 to 1.4 (bigger heads look more anime) |
 
-**Body preset** sets them all at once: Adult woman, Slim woman, Plump woman, Adult man, Big man, Heavy, Anime girl,
-Anime boy, Teen, Child.
+**Body preset** sets them all at once: Adult woman, Adult man, Anime girl, Anime boy, Teen, Child.
 
-The 3D pose ControlNet copies the pose and the proportions (how tall, how long the limbs, how big the head), hardly
-the finer shape of a body. Write that in the prompt: muscular, plump, wide hips, flat chest…
-The [Gallery](Gallery#bodies) shows six bodies with and without those words.
+The 3D pose ControlNet copies the pose and the proportions (how tall, how long the limbs, how big the head), not the
+shape of a body: thin, plump or muscular, the picture comes out the same. So there is no weight (0.1.0 had one; a scene
+saved with it still loads, without it). Write the shape in the prompt: muscular, plump, wide hips, flat chest… The
+[Gallery](Gallery#bodies) shows six bodies with and without those words.
 
 ## Called
 
