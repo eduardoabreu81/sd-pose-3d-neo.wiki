@@ -5,5 +5,6 @@
 - [The Prompt](The-Prompt)
 - [Outputs](Outputs)
 - [Scenes and Files](Scenes-and-Files)
+- [Gallery](Gallery)
 - [Troubleshooting](Troubleshooting)
 - [Development](Development)

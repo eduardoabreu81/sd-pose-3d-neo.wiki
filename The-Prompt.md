@@ -38,6 +38,8 @@ sat, the woman stood). Places keep who is who; a sentence per figure keeps each 
 
 ![Five two-figure scenes on Anima](https://raw.githubusercontent.com/eduardoabreu81/sd-pose-3d-neo/main/.github/images/two-figures.jpg)
 
+Each scene large, next to the 3D picture it was made from and with its whole prompt, is in the [Gallery](Gallery#two-figures).
+
 What to call each figure is set in **Called** ([Figures and Bodies](Figures-and-Bodies#called)): *an old man in a
 suit*, *a little girl in a yellow dress*… Clothes and looks of one figure belong there, not in the rest of the prompt,
 where they would go to everyone.
