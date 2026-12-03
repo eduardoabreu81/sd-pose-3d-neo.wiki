@@ -15,7 +15,7 @@ adds to the prompt, what each output is for, and what to do when a result is not
 | **[The Prompt](The-Prompt)** | The tags Send adds for one figure, the count and sentences for several, the camera's tags and their angles. |
 | **[Outputs](Outputs)** | 3D model, OpenPose, depth and mask, which ControlNet each one is for, and what Send does with the unit. |
 | **[Scenes and Files](Scenes-and-Files)** | PNG, OpenPose JSON, and saving and loading a scene. |
-| **[Gallery](Gallery)** | Every test generation next to the 3D picture it was made from, with its prompt: 12 single poses and 5 two-figure scenes. |
+| **[Gallery](Gallery)** | Every test generation next to the 3D picture it was made from, with its prompt: 12 single poses, 5 two-figure scenes, and 6 bodies with and without body words in the prompt. |
 | **[Troubleshooting](Troubleshooting)** | The model download, mixed-up figures, poses the model misses, and what to check first. |
 | **[Development](Development)** | How the code is laid out, the harness, the tests, and how a pose preset is written. |
 

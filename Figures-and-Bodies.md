@@ -26,6 +26,7 @@ Anime boy, Teen, Child.
 
 The 3D pose ControlNet copies the pose and the proportions (how tall, how long the limbs, how big the head), hardly
 the finer shape of a body. Write that in the prompt: muscular, plump, wide hips, flat chest…
+The [Gallery](Gallery#bodies) shows six bodies with and without those words.
 
 ## Called
 

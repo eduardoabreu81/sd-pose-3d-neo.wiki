@@ -2,7 +2,8 @@
 
 What the panel sent to ControlNet (left: the **3D model** output) and what Anima made of it (right). Every picture
 is a turbo Anima merge at 832 × 1216, Euler, 8 steps, Simple, CFG 1, seed 1234, the `anima_3dpose_6200` ControlNet at
-weight 1, and the prompt below it: the base prompt plus what **Send** added.
+weight 1, and the prompt below it: the base prompt plus what **Send** added. Jump to [One figure](#one-figure),
+[Two figures](#two-figures) or [Bodies](#bodies).
 
 > The 3D pictures on the left were rendered again from the same scenes for this page.
 
@@ -165,3 +166,120 @@ Hands behind back (Adult man, called *an old man in a suit*) + Waving (Child, ca
 ```
 
 Made before 0.1.0 counted a figure by what it is called: the panel now starts this prompt with `1boy, 1girl`.
+
+## Bodies
+
+The same pose (Contrapposto, ¾) on six bodies. Left: the **3D model** picture. Middle: the base prompt alone. Right: the
+same prompt with words for the body. Same seed in both, so only the words change.
+
+Without words, all four women come out with the same slim body and both men as a slim young man: the 3D pose
+ControlNet copies the pose and the proportions, hardly the shape. The words do that part, so give the body in the prompt
+(or in **Called**, with several figures).
+
+### Slim woman · Weight 0.25
+
+![Slim woman: the 3D model picture, the base prompt and the prompt with body words](https://raw.githubusercontent.com/wiki/eduardoabreu81/sd-pose-3d-neo/images/body_slim.jpg)
+
+Base prompt:
+
+```text
+masterpiece, best quality, 1girl, solo, full body, tank top, shorts, sneakers, simple background, white background, standing, contrapposto
+```
+
+With the body:
+
+```text
+masterpiece, best quality, 1girl, solo, slim, skinny, thin arms, full body, tank top, shorts, sneakers, simple background, white background, standing, contrapposto
+```
+
+Already slim without the words; they change little.
+
+### Adult woman · Weight 0.5
+
+![Adult woman: the 3D model picture, the base prompt and the prompt with body words](https://raw.githubusercontent.com/wiki/eduardoabreu81/sd-pose-3d-neo/images/body_adult.jpg)
+
+Base prompt:
+
+```text
+masterpiece, best quality, 1girl, solo, full body, tank top, shorts, sneakers, simple background, white background, standing, contrapposto
+```
+
+With the body:
+
+```text
+masterpiece, best quality, 1girl, solo, curvy, wide hips, thick thighs, full body, tank top, shorts, sneakers, simple background, white background, standing, contrapposto
+```
+
+The 3D body is average: the curves come only from the words.
+
+### Plump woman · Weight 0.8
+
+![Plump woman: the 3D model picture, the base prompt and the prompt with body words](https://raw.githubusercontent.com/wiki/eduardoabreu81/sd-pose-3d-neo/images/body_plump.jpg)
+
+Base prompt:
+
+```text
+masterpiece, best quality, 1girl, solo, full body, tank top, shorts, sneakers, simple background, white background, standing, contrapposto
+```
+
+With the body:
+
+```text
+masterpiece, best quality, 1girl, solo, plump, curvy, wide hips, thick thighs, full body, tank top, shorts, sneakers, simple background, white background, standing, contrapposto
+```
+
+Without the words she comes out as slim as the others.
+
+### Plump woman · Weight 1 (the most)
+
+![Plump woman: the 3D model picture, the base prompt and the prompt with body words](https://raw.githubusercontent.com/wiki/eduardoabreu81/sd-pose-3d-neo/images/body_heavy.jpg)
+
+Base prompt:
+
+```text
+masterpiece, best quality, 1girl, solo, full body, tank top, shorts, sneakers, simple background, white background, standing, contrapposto
+```
+
+With the body:
+
+```text
+masterpiece, best quality, 1girl, solo, fat, chubby, belly, thick arms, full body, tank top, shorts, sneakers, simple background, white background, standing, contrapposto
+```
+
+Only the words bring the belly and the weight.
+
+### Adult man · Weight 0.5
+
+![Adult man: the 3D model picture, the base prompt and the prompt with body words](https://raw.githubusercontent.com/wiki/eduardoabreu81/sd-pose-3d-neo/images/body_man.jpg)
+
+Base prompt:
+
+```text
+masterpiece, best quality, 1boy, solo, full body, tank top, shorts, sneakers, simple background, white background, standing, contrapposto
+```
+
+With the body:
+
+```text
+masterpiece, best quality, 1boy, solo, muscular male, abs, pectorals, full body, tank top, shorts, sneakers, simple background, white background, standing, contrapposto
+```
+
+Without the words, a slim young man; with them, the muscles.
+
+### Big man · Weight 0.8
+
+![Big man: the 3D model picture, the base prompt and the prompt with body words](https://raw.githubusercontent.com/wiki/eduardoabreu81/sd-pose-3d-neo/images/body_bigman.jpg)
+
+Base prompt:
+
+```text
+masterpiece, best quality, 1boy, solo, full body, tank top, shorts, sneakers, simple background, white background, standing, contrapposto
+```
+
+With the body:
+
+```text
+masterpiece, best quality, 1boy, solo, muscular male, broad shoulders, biceps, thick arms, large pectorals, full body, tank top, shorts, sneakers, simple background, white background, standing, contrapposto
+```
+
+The 3D body is wider, the picture is not: the size comes from the words.
