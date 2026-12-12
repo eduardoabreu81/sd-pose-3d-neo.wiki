@@ -18,6 +18,7 @@ adds to the prompt, what each output is for, and what to do when a result is not
 | **[Gallery](Gallery)** | Every test generation next to the 3D picture it was made from, with its prompt: 12 single poses, 5 two-figure scenes, and 6 bodies with and without body words in the prompt. |
 | **[Troubleshooting](Troubleshooting)** | The model download, mixed-up figures, poses the model misses, and what to check first. |
 | **[Development](Development)** | How the code is laid out, the harness, the tests, and how a pose preset is written. |
+| **[Changelog](Changelog)** | What each version brought |
 
 ## Scope
 
