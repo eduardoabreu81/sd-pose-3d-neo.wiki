@@ -8,3 +8,4 @@
 - [Gallery](Gallery)
 - [Troubleshooting](Troubleshooting)
 - [Development](Development)
+- [Changelog](Changelog)
