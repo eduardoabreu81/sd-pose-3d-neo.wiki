@@ -2,6 +2,10 @@
 
 See also the [releases](https://github.com/eduardoabreu81/sd-pose-3d-neo/releases).
 
+## v0.1.2 - reForge Support
+
+- **Runs on reForge (Gradio 6)** - the Pose 3D panel loads when its accordion is opened, in txt2img and img2img; Forge Neo is unchanged
+
 ## v0.1.1
 
 - **No more Weight** - the 3D pose ControlNet copies the pose and the proportions, not the shape of a body: thin, plump or muscular, the picture came out the same ([see it](Gallery#bodies)). The Weight slider and the presets that only changed it (Slim woman, Plump woman, Big man, Heavy) are gone; give the shape in the prompt
